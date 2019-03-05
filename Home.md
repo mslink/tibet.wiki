@@ -1,0 +1,3 @@
+Tibet provides an in-memory representation of domain models expressed in GraphML diagrams created with yEd. It will give you access to all model elements existing in your diagrams via an API. The tool may be used for Model-driven engineering (MDE).
+
+Tibet will parse a selected subset of all diagram elements available. This subset forms a specific graphical language enabling you to create abstract representations of the application domain. 
