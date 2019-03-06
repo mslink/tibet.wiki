@@ -4,4 +4,4 @@ Tibet will parse a selected subset of all diagram elements available in yEd. Thi
 
 Tibet supports a rash of concept classes you may use such as Entity Types, Class Types, Associations, Semantic Edges and so forth.
 
-Details will follow. 
+Details and examples will follow.
